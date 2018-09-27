@@ -169,6 +169,8 @@ Entre los métodos utilizados tiene nuevoVecino() que sirve para agregar puntos 
 ## Calculos:
 La clase Calculos tiene el método distancia() que sirve para encontrar la distancia entre 2 puntos al ingresarle las coordenadas x,y de cada punto.
 También cuenta con el método pitagoras() que sirve para encontrar la distancia máxima permitida para un movimiento que seria formar una diagonal.
+## Figuras:
+La clase Figuras tiene como función crear polígonos por medio de puntos, estos puntos los recibe constantemente cuando son actualizados en la lista de puntos y los agrega a la lista de puntos que los contiene a todos.
 
 
 
