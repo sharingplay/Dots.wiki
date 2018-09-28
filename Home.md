@@ -57,22 +57,6 @@ Yo como jugador quiero poder jugar en linea con otra persona.
     Comunicar cliente y server
 
 
-
-## Asignación de Tareas por miembro de grupo
-### Mario: 
-           Hacer una malla de puntos donde el cliente pueda jugar y dibujar.
-           Hacer que el cliente pueda unir dos puntos distintos para poder formar una línea.
-          Hacer funciones que validen si las líneas hechas por el usuario forman una figura válida.
-### Wajib: 
-	Obtener el puntaje del jugador que completa el dibujo de acuerdo a la cantidad de segmentos de este.
-        Bloquear un segmento para que ya no se pueda utilizar si el otro jugador ya la utilizó.
-        Asignar la figura creada a una lista de figuras existentes para poder validar las demás.
-### Gretchell: 
-	Crear el servidor en el cual va a estar la lógica del juego.
-	Crear el cliente, el cual recibe los movimientos del jugador y dibuja la malla de puntos.
-	Crear los sockets para la comunicación entre el cliente y el servidor para poder jugar en linea.
-
-
 ## **Lista de features e historias de usuario:**
 
 ## Unir Puntos:
