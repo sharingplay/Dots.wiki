@@ -33,10 +33,15 @@ Los mínimos requerimientos para que funcione el juego, es una interfaz multijug
 
 El juego debe ser capaz llevar el orden de juego de los jugadores y otorgar el puntaje respectivo a cada figura completada. 
 
-# II. Diagrama de clases Inicial:
+# II. Diagrama de clases 
 
-
+##Inicial:
 ![](https://cdn1.savepice.ru/uploads/2018/9/20/8f73195598fa8ece29c1cb2491cbec2b-full.png)
+
+## Final
+![](https://cdn1.savepice.ru/uploads/2018/9/28/89dc11579d345ecce2eac4f74610d85c-full.png)
+
+
 
 # III. Descripción detallada de los algoritmos:
 ## Punto:
