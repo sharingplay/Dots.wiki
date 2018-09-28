@@ -28,7 +28,7 @@ Este proyecto pretende la creación del juego multijugador “Dots” donde dos 
 Además, el servidor es el encargado de la lógica del programa, por lo que los jugadores van a estar enviando información al servidor y actualizando constantemente para ver los cambios en el juego.
 
 
-# Minimal System Span:
+## Minimal System Span:
 Los mínimos requerimientos para que funcione el juego, es una interfaz multijugador, que se conecten a un servidor donde se encuentre toda la lógica y los jugadores puedan unir puntos y realizar al menos cuadrados de figura geométrica.
 
 El juego debe ser capaz llevar el orden de juego de los jugadores y otorgar el puntaje respectivo a cada figura completada. 
