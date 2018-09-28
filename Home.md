@@ -33,12 +33,7 @@ Los mínimos requerimientos para que funcione el juego, es una interfaz multijug
 
 El juego debe ser capaz llevar el orden de juego de los jugadores y otorgar el puntaje respectivo a cada figura completada. 
 
-
-# Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental:
-![](https://cdn1.savepice.ru/uploads/2018/9/20/91572083e1c58fed20ec6e6f10a2557c-full.png)
-
-
-# Diagrama de clases Inicial:
+# II. Diagrama de clases Inicial:
 
 
 ![](https://cdn1.savepice.ru/uploads/2018/9/20/8f73195598fa8ece29c1cb2491cbec2b-full.png)
