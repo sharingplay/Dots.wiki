@@ -57,7 +57,7 @@ También cuenta con el método pitagoras() que sirve para encontrar la distancia
 La clase Figuras tiene como función crear polígonos por medio de puntos, estos puntos los recibe constantemente cuando son actualizados en la lista de puntos y los agrega a la lista de puntos que los contiene a todos.
 Ademas, la clase figura crea áreas a partir de los polígonos creados y el que se va a crear, para asi verificar si colisionan.
 
-# Descripción detallada de estructuras de datos:
+# IV. Descripción detallada de estructuras de datos:
 
 ## Nodo:
 La clase nodo cuenta con un constructor que permite crear nodos con el valor que se le ingrese, ademas cada nodo tiene un puntero para hacer referencia a otro o a null.
@@ -70,7 +70,7 @@ La clase ListaSimple tiene un atributo de tipo nodo que marca el inicio de la li
 
 
 
-# Bibliografía
+# V. Bibliografía
 ProgrammingKnowledge,director.JavaFx Tutorial For Beginners 4 - How to Use Lambda Expressions to Handle Events. YouTube, YouTube, 21 Oct. 2015, www.youtube.com/watch?v=57zkzBE0g48.
 
 ProjectRin, director. JavaFX Tutorial part8 How to Use Image. YouTube, YouTube, 2 June 2016, www.youtube.com/watch?v=F8bY18QAj6U
