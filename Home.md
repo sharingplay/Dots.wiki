@@ -35,7 +35,7 @@ El juego debe ser capaz llevar el orden de juego de los jugadores y otorgar el p
 
 # II. Diagrama de clases 
 
-##Inicial:
+## Inicial:
 ![](https://cdn1.savepice.ru/uploads/2018/9/20/8f73195598fa8ece29c1cb2491cbec2b-full.png)
 
 ## Final
