@@ -44,14 +44,28 @@ El juego debe ser capaz llevar el orden de juego de los jugadores y otorgar el p
 
 
 # III. Descripción detallada de los algoritmos:
+
 ## Punto:
 La clase punto tiene como atributos, enteros para hacer referencia a las coordenadas x,y de cada punto. Ademas cada punto tiene una lista simple para guardar la "lista de vecinos", es decir los puntos con los que se comunica.
 Entre los métodos utilizados tiene nuevoVecino() que sirve para agregar puntos a la lista de vecinos de otro punto, equals() que se utiliza para verificar si dos puntos son iguales al tener las mismas coordenadas.
+
 ## Calculos:
 La clase Calculos tiene el método distancia() que sirve para encontrar la distancia entre 2 puntos al ingresarle las coordenadas x,y de cada punto.
 También cuenta con el método pitagoras() que sirve para encontrar la distancia máxima permitida para un movimiento que seria formar una diagonal.
+
 ## Figuras:
 La clase Figuras tiene como función crear polígonos por medio de puntos, estos puntos los recibe constantemente cuando son actualizados en la lista de puntos y los agrega a la lista de puntos que los contiene a todos.
+Ademas, la clase figura crea áreas a partir de los polígonos creados y el que se va a crear, para asi verificar si colisionan.
+
+# Descripción detallada de estructuras de datos:
+
+## Nodo:
+La clase nodo cuenta con un constructor que permite crear nodos con el valor que se le ingrese, ademas cada nodo tiene un puntero para hacer referencia a otro o a null.
+
+## Lista simple:
+La clase ListaSimple tiene un atributo de tipo nodo que marca el inicio de la lista, ademas tiene un atributo de tipo entero para medir el tamaño de la lista. Esta clase cuenta con los métodos para agregar y eliminar nodos de la lista, ademas tiene métodos para obtener el valor que contienen los nodos.
+
+
 
 
 
