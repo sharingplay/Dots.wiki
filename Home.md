@@ -38,7 +38,7 @@ El juego debe ser capaz llevar el orden de juego de los jugadores y otorgar el p
 
 ![](https://cdn1.savepice.ru/uploads/2018/9/20/8f73195598fa8ece29c1cb2491cbec2b-full.png)
 
-# Descripción detallada de los algoritmos:
+# III. Descripción detallada de los algoritmos:
 ## Punto:
 La clase punto tiene como atributos, enteros para hacer referencia a las coordenadas x,y de cada punto. Ademas cada punto tiene una lista simple para guardar la "lista de vecinos", es decir los puntos con los que se comunica.
 Entre los métodos utilizados tiene nuevoVecino() que sirve para agregar puntos a la lista de vecinos de otro punto, equals() que se utiliza para verificar si dos puntos son iguales al tener las mismas coordenadas.
