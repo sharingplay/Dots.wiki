@@ -57,6 +57,13 @@ También cuenta con el método pitagoras() que sirve para encontrar la distancia
 La clase Figuras tiene como función crear polígonos por medio de puntos, estos puntos los recibe constantemente cuando son actualizados en la lista de puntos y los agrega a la lista de puntos que los contiene a todos.
 Ademas, la clase figura crea áreas a partir de los polígonos creados y el que se va a crear, para asi verificar si colisionan.
 
+## Server:
+En el servidor se ejecuta la lógica del juego por lo que tiene atributos para almacenar listas de puntos, figuras creadas, llevar la cuenta del jugador que esta jugando en ese momento.
+En el server se construyen los labels y se definen sus tamaños, posiciones e imágenes ademas, se colocan los labels de cada punto en el cuadro donde se van a mostrar en orden.
+
+## Dibujar:
+La clase dibujar tiene los métodos para pintar los componentes, es decir las lineas y figuras que forme el jugador, dependiendo de que jugador las complete el color de la figura va a cambiar. Si es el jugador 1 se pinta azul, si es el jugador 2 se pinta rojo. Ademas en esta clase se dibujan las lineas con su ajuste para que coincidan en el medio de los puntos.
+
 # IV. Descripción detallada de estructuras de datos:
 
 ## Nodo:
@@ -64,6 +71,7 @@ La clase nodo cuenta con un constructor que permite crear nodos con el valor que
 
 ## Lista simple:
 La clase ListaSimple tiene un atributo de tipo nodo que marca el inicio de la lista, ademas tiene un atributo de tipo entero para medir el tamaño de la lista. Esta clase cuenta con los métodos para agregar y eliminar nodos de la lista, ademas tiene métodos para obtener el valor que contienen los nodos.
+
 
 
 
