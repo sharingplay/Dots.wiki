@@ -106,3 +106,5 @@ Java2s.com. (2018). Creates a polygon. [online] Recuperado de: http://www.java2s
 Tutorialspoint. (n.d.). JavaFX 2D Shapes. Retrieved from https://www.tutorialspoint.com/javafx/javafx_2d_shapes.htm
 
 K. (2015, September 8). Re: Java Swing revalidate() vs repaint() [Web log comment]. Retrieved from https://stackoverflow.com/questions/1097366/java-swing-revalidate-vs-repaint
+
+G,Polet. How does paintComponent work? Retrieved from https://stackoverflow.com/questions/15544549/how-does-paintcomponent-work
