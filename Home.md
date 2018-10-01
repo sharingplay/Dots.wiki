@@ -57,9 +57,9 @@ También cuenta con el método pitagoras() que sirve para encontrar la distancia
 La clase Figuras tiene como función crear polígonos por medio de puntos, estos puntos los recibe constantemente cuando son actualizados en la lista de puntos y los agrega a la lista de puntos que los contiene a todos.
 Ademas, la clase figura crea áreas a partir de los polígonos creados y el que se va a crear, para asi verificar si colisionan.
 
-## Server:
-En el servidor se ejecuta la lógica del juego por lo que tiene atributos para almacenar listas de puntos, figuras creadas, llevar la cuenta del jugador que esta jugando en ese momento.
-En el server se construyen los labels y se definen sus tamaños, posiciones e imágenes ademas, se colocan los labels de cada punto en el cuadro donde se van a mostrar en orden.
+## Logica:
+En la clase Logica se ejecuta la lógica del juego por lo que tiene atributos para almacenar listas de puntos, figuras creadas, llevar la cuenta del jugador que esta jugando en ese momento.
+Se construyen los labels y se definen sus tamaños, posiciones e imágenes ademas, se colocan los labels de cada punto en el cuadro donde se van a mostrar en orden. Ademas cuenta con constantes para la colocación de los puntos separados por un espacio dado. El constructor de la lógica inicializa y asigna las coordenadas a cada punto de la malla.
 
 ## Dibujar:
 La clase dibujar tiene los métodos para pintar los componentes, es decir las lineas y figuras que forme el jugador, dependiendo de que jugador las complete el color de la figura va a cambiar. Si es el jugador 1 se pinta azul, si es el jugador 2 se pinta rojo. Ademas en esta clase se dibujan las lineas con su ajuste para que coincidan en el medio de los puntos.
@@ -85,15 +85,17 @@ ProjectRin, director. JavaFX Tutorial part8 How to Use Image. YouTube, YouTube, 
 
 ProgrammingKnowledge. “JavaFx Tutorial For Beginners 6 - Events with JavaFX Scene Builder.” YouTube, YouTube, 26 Oct. 2015, www.youtube.com/watch?v=cgv63JD7pfc.
 
-Oracle. (2018, June 23). JPanel (Java Platform SE 7 ). Retrieved from https://docs.oracle.com/javase/7/docs/api/javax/swing/JPanel.html
+Oracle. (2018, June 23). JPanel (Java Platform SE 7 ). Recuperado de https://docs.oracle.com/javase/7/docs/api/javax/swing/JPanel.html
+
+Oracle.(2018, June 23). Component (Java Platform SE 7 ). Recuperado de  https://docs.oracle.com/javase/7/docs/api/java/awt/Component.html
 
 [thenewboston]. (2009, Octubre 30). Java Programming Tutorial - 84 - Drawing Graphics [Video file]. Recuperado de: https://www.youtube.com/watch?v=2l5-5PMUc5Y&t=11s
 
-Oracle. (2018, June 23). Package javax.swing. Retrieved from https://docs.oracle.com/javase/7/docs/api/javax/swing/package-summary.html
+Oracle. (2018, June 23). Package javax.swing. Recuperado de  https://docs.oracle.com/javase/7/docs/api/javax/swing/package-summary.html
 
-Oracle. (2018, June 23). Area (Java Platform SE 7 ). Retrieved from https://docs.oracle.com/javase/7/docs/api/java/awt/geom/Area.html
+Oracle. (2018, June 23). Area (Java Platform SE 7 ). Recuperado de  https://docs.oracle.com/javase/7/docs/api/java/awt/geom/Area.html
 
-Oracle. (2018, June 23). Polygon (Java Platform SE 7 ). Retrieved from https://docs.oracle.com/javase/7/docs/api/java/awt/Polygon.html
+Oracle. (2018, June 23). Polygon (Java Platform SE 7 ). Recuperado de  https://docs.oracle.com/javase/7/docs/api/java/awt/Polygon.html
 
 [PlayStation Authority]. (2015, Noviembre 8). Use Ellipse, Polygon, and Polyline in JavaFX 2.5 Graphics [Video file]. Recuperado de: 
 https://www.youtube.com/watch?v=PGX3s6lMsRA
